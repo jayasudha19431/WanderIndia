@@ -4,55 +4,129 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>WanderIndia - Explore India</title>
+    <title>WanderIndia | Discover Incredible India</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h2>WanderIndia 🌍</h2>
+        <h2 class="logo">WanderIndia 🇮🇳</h2>
 
         <nav>
-            <a href="#">Home</a>
-            <a href="#">Destinations</a>
-            <a href="#">Explore</a>
-            <a href="#">About</a>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#culture">Culture</a>
+            <a href="#about">About</a>
         </nav>
     </header>
 
-    <section class="hero">
-        <h1>Discover the Beauty of India</h1>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
 
-        <p>Explore amazing places, cultures and experiences.</p>
+        <p class="tagline">✨ EXPLORE THE SOUL OF INDIA ✨</p>
 
-        <button>Explore Destinations</button>
+        <h1>Discover the Colours of India</h1>
+
+        <p>
+            From royal palaces to peaceful beaches,
+            explore the beauty, culture and traditions of India.
+        </p>
+
+        <a href="#destinations" class="explore-btn">
+            Explore India →
+        </a>
+
     </section>
 
-    <section class="destinations">
+    <!-- Search Section -->
+    <section class="search-section">
 
-        <h2>Popular Destinations</h2>
+        <h2>Where do you want to explore?</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search a city or destination..."
+        >
+
+        <button id="searchButton">Search</button>
+
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+
+        <h2>Explore Popular Destinations</h2>
+
+        <p class="section-description">
+            Every destination has a story to tell.
+        </p>
 
         <div class="cards">
 
             <div class="card">
+                <div class="destination-icon">🌴</div>
                 <h3>Kerala</h3>
-                <p>Explore beautiful backwaters.</p>
+                <p>Discover beautiful backwaters and green landscapes.</p>
             </div>
 
             <div class="card">
-                <h3>Jaipur</h3>
-                <p>Discover royal heritage.</p>
+                <div class="destination-icon">🏰</div>
+                <h3>Rajasthan</h3>
+                <p>Experience royal palaces and colourful traditions.</p>
             </div>
 
             <div class="card">
-                <h3>Manali</h3>
-                <p>Experience mountain beauty.</p>
+                <div class="destination-icon">🏔️</div>
+                <h3>Himachal Pradesh</h3>
+                <p>Explore peaceful mountains and scenic valleys.</p>
+            </div>
+
+            <div class="card">
+                <div class="destination-icon">🛕</div>
+                <h3>Tamil Nadu</h3>
+                <p>Discover ancient temples and rich heritage.</p>
             </div>
 
         </div>
+
     </section>
-<script src="script.js"></script>
+
+    <!-- Culture Section -->
+    <section class="culture" id="culture">
+
+        <h2>Experience Incredible Indian Culture</h2>
+
+        <div class="culture-items">
+            <div>🎭 Festivals</div>
+            <div>🍛 Traditional Food</div>
+            <div>🎨 Art & Crafts</div>
+            <div>🪔 Heritage</div>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2>Our Story</h2>
+
+        <p>
+            WanderIndia is a travel discovery platform
+            created to help people explore India's
+            destinations, cultures and hidden treasures.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 WanderIndia | Explore India, Experience Culture ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
